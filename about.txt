@@ -1,0 +1,2 @@
+This is my first GitHub practice project.
+I am learning Git commands.
