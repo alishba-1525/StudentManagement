@@ -1,2 +1,3 @@
 This is my first GitHub practice project.
 I am learning Git commands.
+Git add, commit, push and pull practiced successfully.
